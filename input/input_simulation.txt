@@ -1,0 +1,144 @@
+processors 2
+memory 768
+sys_period 12
+disk_rate 15
+quantum 4
+algorithm PP_AGING
+min_residency 0
+min_run_time 2
+aging_delta 2
+aging_interval 6
+eager_eviction 0
+memory_policy LRU
+
+process
+release 0
+memory 128
+priority 9
+sequence (8 3 7 3 8)
+
+process
+release 0
+memory 128
+priority 8
+sequence (7 3 8 3 7)
+
+process
+release 0
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 1
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 2
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 3
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 4
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 5
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 6
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 7
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 8
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 9
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 10
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 11
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 12
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 13
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 14
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 15
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 16
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 17
+memory 128
+priority 2
+sequence (5 2 6 2 5)
+
+process
+release 18
+memory 128
+priority 1
+sequence (6 2 5 2 6)
+
+process
+release 20
+memory 128
+priority 2
+sequence (5 2 6 2 5)

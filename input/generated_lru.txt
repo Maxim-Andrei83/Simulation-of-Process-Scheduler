@@ -1,0 +1,612 @@
+processors 4
+memory 2048
+sys_period 25
+disk_rate 10
+quantum 4
+algorithm PP_AGING
+min_residency 2
+min_run_time 3
+aging_delta 2
+aging_interval 8
+eager_eviction 0
+memory_policy LRU
+
+process
+release 0
+memory 192
+priority 6
+sequence (5 4 8 6 7)
+
+process
+release 0
+memory 320
+priority 3
+sequence (6 5 9 7 8)
+
+process
+release 1
+memory 128
+priority 8
+sequence (7 6 10 4 9)
+
+process
+release 1
+memory 224
+priority 5
+sequence (8 3 5 5 3)
+
+process
+release 2
+memory 384
+priority 2
+sequence (14 5 8)
+
+process
+release 2
+memory 160
+priority 7
+sequence (4 5 7 7 5)
+
+process
+release 3
+memory 256
+priority 4
+sequence (6 10 5 13 5)
+
+process
+release 3
+memory 96
+priority 1
+sequence (6 3 9 5 7)
+
+process
+release 4
+memory 192
+priority 6
+sequence (7 4 10 6 8)
+
+process
+release 4
+memory 320
+priority 3
+sequence (40)
+
+process
+release 18
+memory 160
+priority 1
+sequence (9 6 6 4 3)
+
+process
+release 18
+memory 256
+priority 6
+sequence (4 3 7 5 4)
+
+process
+release 19
+memory 96
+priority 3
+sequence (5 4 8 6 5)
+
+process
+release 19
+memory 192
+priority 8
+sequence (5 12 6 12 7)
+
+process
+release 20
+memory 320
+priority 5
+sequence (12 7 8)
+
+process
+release 20
+memory 128
+priority 2
+sequence (8 3 5 5 8)
+
+process
+release 21
+memory 224
+priority 7
+sequence (9 4 6 6 9)
+
+process
+release 21
+memory 384
+priority 4
+sequence (4 5 7 7 3)
+
+process
+release 22
+memory 160
+priority 1
+sequence (5 6 8 4 4)
+
+process
+release 22
+memory 256
+priority 6
+sequence (28)
+
+process
+release 36
+memory 128
+priority 4
+sequence (4 9 4 11 4)
+
+process
+release 36
+memory 224
+priority 1
+sequence (8 5 5 7 7)
+
+process
+release 37
+memory 384
+priority 6
+sequence (9 6 6 4 8)
+
+process
+release 37
+memory 160
+priority 3
+sequence (4 3 7 5 9)
+
+process
+release 30
+memory 256
+priority 8
+sequence (10 5 8)
+
+process
+release 38
+memory 96
+priority 5
+sequence (6 5 9 7 4)
+
+process
+release 39
+memory 192
+priority 2
+sequence (7 6 10 4 5)
+
+process
+release 39
+memory 320
+priority 7
+sequence (3 11 5 10 6)
+
+process
+release 40
+memory 128
+priority 4
+sequence (9 4 6 6 7)
+
+process
+release 40
+memory 224
+priority 1
+sequence (40)
+
+process
+release 54
+memory 96
+priority 7
+sequence (5 6 8 4 9)
+
+process
+release 54
+memory 192
+priority 4
+sequence (6 3 9 5 3)
+
+process
+release 55
+memory 320
+priority 1
+sequence (7 4 10 6 4)
+
+process
+release 55
+memory 128
+priority 6
+sequence (8 5 5 7 5)
+
+process
+release 56
+memory 224
+priority 3
+sequence (6 8 6 13 3)
+
+process
+release 56
+memory 384
+priority 8
+sequence (4 3 7 5 7)
+
+process
+release 57
+memory 160
+priority 5
+sequence (5 4 8 6 8)
+
+process
+release 57
+memory 256
+priority 2
+sequence (6 5 9 7 9)
+
+process
+release 58
+memory 96
+priority 7
+sequence (7 6 10 4 3)
+
+process
+release 58
+memory 192
+priority 4
+sequence (28)
+
+process
+release 72
+memory 384
+priority 2
+sequence (9 4 6 6 5)
+
+process
+release 72
+memory 160
+priority 7
+sequence (5 10 4 12 5)
+
+process
+release 73
+memory 256
+priority 4
+sequence (5 6 8 4 7)
+
+process
+release 73
+memory 96
+priority 1
+sequence (6 3 9 5 8)
+
+process
+release 74
+memory 192
+priority 6
+sequence (12 5 8)
+
+process
+release 74
+memory 320
+priority 3
+sequence (8 5 5 7 3)
+
+process
+release 75
+memory 128
+priority 8
+sequence (9 6 6 4 4)
+
+process
+release 75
+memory 224
+priority 5
+sequence (4 3 7 5 5)
+
+process
+release 76
+memory 384
+priority 2
+sequence (4 12 5 11 7)
+
+process
+release 68
+memory 160
+priority 7
+sequence (40)
+
+process
+release 90
+memory 320
+priority 5
+sequence (7 6 10 4 8)
+
+process
+release 90
+memory 128
+priority 2
+sequence (8 3 5 5 9)
+
+process
+release 91
+memory 224
+priority 7
+sequence (9 4 6 6 3)
+
+process
+release 91
+memory 384
+priority 4
+sequence (4 5 7 7 4)
+
+process
+release 92
+memory 160
+priority 1
+sequence (10 7 8)
+
+process
+release 92
+memory 256
+priority 6
+sequence (3 9 6 10 4)
+
+process
+release 93
+memory 96
+priority 3
+sequence (7 4 10 6 7)
+
+process
+release 93
+memory 192
+priority 8
+sequence (8 5 5 7 8)
+
+process
+release 94
+memory 320
+priority 5
+sequence (9 6 6 4 9)
+
+process
+release 94
+memory 128
+priority 2
+sequence (28)
+
+process
+release 108
+memory 256
+priority 8
+sequence (5 4 8 6 4)
+
+process
+release 108
+memory 96
+priority 5
+sequence (6 5 9 7 5)
+
+process
+release 109
+memory 192
+priority 2
+sequence (6 11 4 13 6)
+
+process
+release 109
+memory 320
+priority 7
+sequence (8 3 5 5 7)
+
+process
+release 110
+memory 128
+priority 4
+sequence (14 5 8)
+
+process
+release 110
+memory 224
+priority 1
+sequence (4 5 7 7 9)
+
+process
+release 111
+memory 384
+priority 6
+sequence (5 6 8 4 3)
+
+process
+release 111
+memory 160
+priority 3
+sequence (6 3 9 5 4)
+
+process
+release 112
+memory 256
+priority 8
+sequence (7 4 10 6 5)
+
+process
+release 112
+memory 96
+priority 5
+sequence (40)
+
+process
+release 126
+memory 224
+priority 3
+sequence (9 6 6 4 7)
+
+process
+release 126
+memory 384
+priority 8
+sequence (4 3 7 5 8)
+
+process
+release 127
+memory 160
+priority 5
+sequence (5 4 8 6 9)
+
+process
+release 127
+memory 256
+priority 2
+sequence (6 5 9 7 3)
+
+process
+release 120
+memory 96
+priority 7
+sequence (12 7 8)
+
+process
+release 128
+memory 192
+priority 4
+sequence (8 3 5 5 5)
+
+process
+release 129
+memory 320
+priority 1
+sequence (4 10 6 11 5)
+
+process
+release 129
+memory 128
+priority 6
+sequence (4 5 7 7 7)
+
+process
+release 130
+memory 224
+priority 3
+sequence (5 6 8 4 8)
+
+process
+release 130
+memory 384
+priority 8
+sequence (28)
+
+process
+release 144
+memory 192
+priority 6
+sequence (7 4 10 6 3)
+
+process
+release 144
+memory 320
+priority 3
+sequence (8 5 5 7 4)
+
+process
+release 145
+memory 128
+priority 8
+sequence (9 6 6 4 5)
+
+process
+release 145
+memory 224
+priority 5
+sequence (3 12 4 10 7)
+
+process
+release 146
+memory 384
+priority 2
+sequence (10 5 8)
+
+process
+release 146
+memory 160
+priority 7
+sequence (6 5 9 7 8)
+
+process
+release 147
+memory 256
+priority 4
+sequence (7 6 10 4 9)
+
+process
+release 147
+memory 96
+priority 1
+sequence (8 3 5 5 3)
+
+process
+release 148
+memory 192
+priority 6
+sequence (9 4 6 6 4)
+
+process
+release 148
+memory 320
+priority 3
+sequence (40)
+
+process
+release 162
+memory 160
+priority 1
+sequence (6 9 5 13 4)
+
+process
+release 162
+memory 256
+priority 6
+sequence (6 3 9 5 7)
+
+process
+release 163
+memory 96
+priority 3
+sequence (7 4 10 6 8)
+
+process
+release 163
+memory 192
+priority 8
+sequence (8 5 5 7 9)
+
+process
+release 164
+memory 320
+priority 5
+sequence (14 7 8)
+
+process
+release 164
+memory 128
+priority 2
+sequence (4 3 7 5 4)
+
+process
+release 165
+memory 224
+priority 7
+sequence (5 4 8 6 5)
+
+process
+release 165
+memory 384
+priority 4
+sequence (5 11 6 12 6)
+
+process
+release 166
+memory 160
+priority 1
+sequence (7 6 10 4 7)
+
+process
+release 158
+memory 256
+priority 6
+sequence (28)

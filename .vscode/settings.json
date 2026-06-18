@@ -1,0 +1,15 @@
+{
+    "C_Cpp.default.compilerPath": "C:/ProgramData/mingw64/mingw64/bin/g++.exe",
+    "cmake.kits": [
+        {
+            "name": "MinGW GCC 15.2",
+            "compilers": {
+                "C": "C:/ProgramData/mingw64/mingw64/bin/gcc.exe",
+                "CXX": "C:/ProgramData/mingw64/mingw64/bin/g++.exe"
+            }
+        }
+    ],
+    "terminal.integrated.env.windows": {
+        "PATH": "C:\\ProgramData\\mingw64\\mingw64\\bin;${env:PATH}"
+    }
+}
