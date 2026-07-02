@@ -59,6 +59,8 @@ int main(int argc, char* argv[])
     delete logger;
     delete algorithm;
     delete policy;
+
+    std::cout << "DONE" << std::endl;
     
     return 0;
 }
